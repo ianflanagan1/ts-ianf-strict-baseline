@@ -7,9 +7,10 @@ includes:
 
 tasks:
   setup:
-    desc: Install dependencies from the lockfile
+    desc: Install dependencies from the lockfile and let direnv load the devbox environment
     cmds:
       - pnpm install --frozen-lockfile
+      - if command -v devbox >/dev/null && command -v direnv >/dev/null; then direnv allow; fi
 
   build:
     desc: Build dist/
