@@ -34,7 +34,8 @@ type Role = 'entrypoint' | 'driving-adapter' | 'driven-adapter' | 'port' | 'orch
 
 type Listing = {
   readonly language: 'typescript';
-  readonly baseline: string;
+  readonly setup: 'ianf-strict';
+  readonly 'manifest-unit': string;
   readonly roles: Readonly<Record<Role, string>>;
   readonly 'reviewed-roles': ReadonlyArray<Role>;
   readonly checks: Readonly<Record<string, Check>>;
@@ -91,7 +92,8 @@ const noHelpers =
 
 const listing: Listing = {
   language: 'typescript',
-  baseline: '@ianflanagan1/ts-ianf-strict-baseline',
+  setup: 'ianf-strict',
+  'manifest-unit': '@ianflanagan1/ts-ianf-strict-baseline',
   // Every role is told by where a module is, never from a declaration's own code, which every-declaration-has-one-role
   // records as its gap.
   roles: {

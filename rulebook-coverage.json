@@ -1,6 +1,7 @@
 {
   "language": "typescript",
-  "baseline": "@ianflanagan1/ts-ianf-strict-baseline",
+  "setup": "ianf-strict",
+  "manifest-unit": "@ianflanagan1/ts-ianf-strict-baseline",
   "roles": {
     "entrypoint": "By path: the module src/main.ts or src/main.tsx, and nothing else, so the checks tell one entrypoint and no second program's. Its helpers are the functions it leaves unexported; a module of wiring that entrypoints share has no directory, and is reported as having no role.",
     "driving-adapter": "By path: every module under src/adapters/driving/. The checks don't tell a driving adapter's entry from the helpers that serve its contract, or one driving adapter from another. The checks tell no helper from a member: every module there counts as a member, and a helper is a function or type a module leaves unexported.",

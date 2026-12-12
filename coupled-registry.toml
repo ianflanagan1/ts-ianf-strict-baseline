@@ -17,7 +17,7 @@ why = "ESLint and dependency-cruiser must find each role at the same paths, and 
 
 [reviewed."COUPLED:coverage-listing-schema:"]
 definition = "728a2b7f4c370fec"
-"COUPLED:coverage-listing-schema: listing" = { block = "5307bad15c69ac96" }
+"COUPLED:coverage-listing-schema: listing" = { block = "43048096db08b740" }
 
 [reviewed."COUPLED:tool-cache-dir:"]
 definition = "a4e87f9c6e3adc93"
