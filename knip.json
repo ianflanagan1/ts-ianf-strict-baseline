@@ -1,6 +1,6 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
-  "entry": ["src/adapters/driving/eslint.ts", "src/main.ts"],
+  "entry": ["src/adapters/driving/eslint.ts", "src/adapters/driving/plugin.ts", "src/main.ts"],
   "project": ["src/**/*.ts"],
   "ignore": ["src/fixtures/**"]
 }

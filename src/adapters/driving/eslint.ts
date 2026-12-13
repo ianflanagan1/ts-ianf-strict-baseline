@@ -5,10 +5,7 @@ import tseslint from 'typescript-eslint';
 import reactHooks from 'eslint-plugin-react-hooks';
 import jsxA11y from 'eslint-plugin-jsx-a11y';
 import { bannedSyntax } from '../../core/bannedSyntax.ts';
-import { importsReachNothingImpure } from './importsReachNothingImpure.ts';
-import { noConfiguration } from './noConfiguration.ts';
-import { noEffects } from './noEffects.ts';
-import { noUnusedResult } from './noUnusedResult.ts';
+import { rules as ownRules } from './plugin.ts';
 
 export { bannedSyntax };
 
@@ -95,14 +92,6 @@ const testBlock: Linter.Config = {
     // Builders and test helpers are stateless functions, so a test may pass several values to them.
     'max-params': 'off',
   },
-};
-
-// The baseline's own rules, by the names the plugin registers.
-const ownRules = {
-  'no-unused-result': noUnusedResult,
-  'no-effects': noEffects,
-  'no-configuration': noConfiguration,
-  'imports-reach-nothing-impure': importsReachNothingImpure,
 };
 
 // The baseline for a TypeScript project whose tsconfig is in `tsconfigRootDir`. A project adds its own blocks after
